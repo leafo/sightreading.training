@@ -45,6 +45,20 @@
         // }
     }
 
+    &.c_staff {
+        .cleff {
+            position: absolute;
+            left: 10px;
+            height: 100%;
+            top: 0;
+        }
+
+        &.tenor_staff .cleff {
+            // shift up one staff space so C sits on the 4th line
+            top: -25%;
+        }
+    }
+
     .ledger_line {
         position: absolute;
         height: 2px;

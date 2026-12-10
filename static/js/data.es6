@@ -7,7 +7,7 @@ import {
 } from "st/generators"
 
 import {ChordGenerator, MultiKeyChordGenerator} from "st/chord_generators"
-import {GStaff, FStaff, GrandStaff, ChordStaff} from "st/components/staves"
+import {GStaff, FStaff, AltoStaff, TenorStaff, GrandStaff, ChordStaff} from "st/components/staves"
 
 let smoothInput = {
   name: "smoothness",
@@ -55,6 +55,28 @@ export const STAVES = [
     range: ["C3", "E5"],
     render: function(props=this.state) {
       return <FStaff
+        ref={(staff) => this.staff = staff}
+        {...props}
+      />
+    },
+  },
+  {
+    mode: "notes",
+    name: "alto",
+    range: ["C4", "C6"],
+    render: function(props=this.state) {
+      return <AltoStaff
+        ref={(staff) => this.staff = staff}
+        {...props}
+      />
+    },
+  },
+  {
+    mode: "notes",
+    name: "tenor",
+    range: ["A3", "A5"],
+    render: function(props=this.state) {
+      return <TenorStaff
         ref={(staff) => this.staff = staff}
         {...props}
       />

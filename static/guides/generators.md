@@ -12,6 +12,8 @@ You can choose from the following:
 
 * <img src="/static/svg/clefs.G.svg" alt="G Cleff" width=25 height=25 /> Treble
 * <img src="/static/svg/clefs.F_change.svg" alt="F Cleff" width=25 height=20 /> Bass
+* <img src="/static/svg/clefs.C.svg" alt="C Cleff" width=20 height=25 /> Alto
+* <img src="/static/svg/clefs.C.svg" alt="C Cleff" width=20 height=25 /> Tenor
 * Grand — A combination of treble and bass at the same time
 
 ## Choosing a generator type

@@ -229,6 +229,11 @@ export class SongNoteList extends Array {
             return "bass"
           case "g":
             return "treble"
+          case "c":
+          case "a":
+            return "alto"
+          case "t":
+            return "tenor"
         }
       }
     }

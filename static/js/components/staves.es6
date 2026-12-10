@@ -193,6 +193,28 @@ export class FStaff extends Staff {
   }
 }
 
+export class AltoStaff extends Staff {
+  static defaultProps = {
+    // middle line is middle C (C5 in this app's octave naming)
+    keySignatureCenter: "G5",
+    upperRow: 39, // G5
+    lowerRow: 31, // F4
+    cleffImage: "/static/svg/clefs.C.svg",
+    staffClass: "c_staff alto_staff",
+  }
+}
+
+export class TenorStaff extends Staff {
+  static defaultProps = {
+    // fourth line from bottom is middle C (C5)
+    keySignatureCenter: "C5",
+    upperRow: 37, // E5
+    lowerRow: 29, // D4
+    cleffImage: "/static/svg/clefs.C.svg",
+    staffClass: "c_staff tenor_staff",
+  }
+}
+
 export class GrandStaff extends React.Component {
   constructor(props) {
     super(props)

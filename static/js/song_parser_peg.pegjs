@@ -25,7 +25,7 @@ setTrack
   }
 
 setCleff
-  = "/" cleff:[gcfGCF] {
+  = "/" cleff:[gcfatGCFAT] {
     return ["cleff", cleff.toLowerCase()]
   }
 
